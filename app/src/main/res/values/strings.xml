@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Afinador Viola</string>
+    <string name="standard_guitar">Violão · afinação padrão</string>
+    <string name="mic_idle">Inicie a escuta para usar o microfone.</string>
+    <string name="mic_waiting">Toque uma corda por vez.</string>
+    <string name="permission_denied">Permita o uso do microfone para afinar.</string>
+    <string name="permission_blocked">Ative a permissão de microfone nos ajustes do app.</string>
+    <string name="mic_error">Não foi possível iniciar ou manter a escuta.</string>
+    <string name="start_listening">Iniciar escuta</string>
+    <string name="pause_listening">Pausar escuta</string>
+    <string name="grant_permission">Permitir microfone</string>
+    <string name="open_settings">Abrir ajustes</string>
+    <string name="retry">Tentar novamente</string>
+    <string name="waiting_note">—</string>
+    <string name="readout_hz">%1$.1f Hz</string>
+    <string name="readout_cents">%1$+.1f cents</string>
+    <string name="zero_cents">0 cents</string>
+    <string name="note_name">%1$s%2$d</string>
+    <string name="target_note">Alvo %1$s · %2$.1f Hz</string>
+    <string name="in_tune">Afinado</string>
+    <string name="flat">Grave · aperte a corda</string>
+    <string name="sharp">Agudo · afrouxe a corda</string>
+    <string name="meter_flat">−50</string>
+    <string name="meter_center">0</string>
+    <string name="meter_sharp">+50</string>
+    <string name="select_string">Corda alvo</string>
+    <string name="automatic">Automático</string>
+    <string name="reference_pitch">Lá4 = 440 Hz</string>
+    <string name="string_number">%1$dª corda</string>
+    <string-array name="notes">
+        <item>Dó</item>
+        <item>Dó♯</item>
+        <item>Ré</item>
+        <item>Ré♯</item>
+        <item>Mi</item>
+        <item>Fá</item>
+        <item>Fá♯</item>
+        <item>Sol</item>
+        <item>Sol♯</item>
+        <item>Lá</item>
+        <item>Lá♯</item>
+        <item>Si</item>
+    </string-array>
+</resources>

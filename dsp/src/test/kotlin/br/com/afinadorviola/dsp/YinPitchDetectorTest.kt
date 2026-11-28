@@ -49,7 +49,7 @@ class YinPitchDetectorTest {
     }
 
     @Test
-    fun detectsAClearNoteBetweenOpenStringPitches() {
+    fun detectsASharpChromaticNote() {
         val expected = 440.0 * 2.0.pow(1.0 / 12.0)
         val actual = checkNotNull(detector.detect(tone(expected)))
         assertEquals(70, Tuning.read(actual).detectedNote.midi)

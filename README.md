@@ -8,7 +8,7 @@ Aplicativo Android para afinação de violão em tempo real. O processamento é 
 2. Toque uma corda por vez. Use **Automático** para identificar a nota cromática mais próxima ou selecione uma corda para afinar em relação à nota alvo.
 3. Aperte a corda se estiver grave e afrouxe se estiver aguda. O app indica **Afinado** dentro de ±5 cents.
 
-O modo manual usa afinação padrão com Lá4 = 440 Hz: Mi2, Lá2, Ré3, Sol3, Si3 e Mi4, da 6ª à 1ª corda. O medidor vai de −50 a +50 cents. A leitura numérica mostra o desvio real mesmo fora da escala.
+O modo manual usa Lá4 = 440 Hz como referência. Da 6ª à 1ª, as cordas são Mi2, Lá2, Ré3, Sol3, Si3 e Mi4. O medidor vai de −50 a +50 cents. A leitura numérica mostra o desvio real mesmo fora da escala.
 
 ## Desenvolvimento
 

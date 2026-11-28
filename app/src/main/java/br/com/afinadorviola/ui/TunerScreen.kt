@@ -115,7 +115,7 @@ private fun Readout(
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
-    val cents = reading?.cents
+    val cents = reading?.cents?.let { (it * 10).roundToInt() / 10.0 }
     val tuned = cents != null && abs(cents) <= Tuning.IN_TUNE_CENTS
     val indicatorColor = when {
         cents == null -> colors.onSurfaceVariant
@@ -166,10 +166,9 @@ private fun Readout(
 
             Box(modifier = Modifier.heightIn(min = 30.dp), contentAlignment = Alignment.Center) {
                 if (cents != null) {
-                    val rounded = cents.roundToInt()
                     Text(
-                        text = if (rounded == 0) stringResource(R.string.zero_cents)
-                        else stringResource(R.string.readout_cents, rounded),
+                        text = if (cents == 0.0) stringResource(R.string.zero_cents)
+                        else stringResource(R.string.readout_cents, cents),
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.Medium,
                         color = indicatorColor,
